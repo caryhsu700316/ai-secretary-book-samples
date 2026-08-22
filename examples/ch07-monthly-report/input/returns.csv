@@ -1,0 +1,5 @@
+date,order_id,product,quantity,return_amount,reason
+2026-05-10,S-0501,Wireless Headphones,1,1200,Changed Mind
+2026-05-20,S-0503,Phone Case,5,1000,Wrong Size
+2026-06-12,S-0601,Wireless Headphones,2,2400,Changed Mind
+2026-06-25,S-0603,Phone Case,3,600,Wrong Size

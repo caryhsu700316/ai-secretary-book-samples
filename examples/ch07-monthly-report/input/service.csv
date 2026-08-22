@@ -1,0 +1,9 @@
+date,case_id,category,status
+2026-05-04,C-0501,Shipping Inquiry,Closed
+2026-05-11,C-0502,Product Question,Closed
+2026-05-19,C-0503,Return,Closed
+2026-06-03,C-0601,Shipping Inquiry,Closed
+2026-06-10,C-0602,Product Question,In Progress
+2026-06-17,C-0603,Return,Closed
+2026-06-24,C-0604,Shipping Inquiry,Closed
+2026-06-29,C-0605,Product Question,In Progress

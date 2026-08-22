@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.p12
+secrets/
+credentials/
+input/private/
+output/
+*.log
+~$*

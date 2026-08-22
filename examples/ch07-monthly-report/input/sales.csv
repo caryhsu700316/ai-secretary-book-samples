@@ -1,0 +1,10 @@
+date,order_id,product,quantity,unit_price,amount
+2026-05-03,S-0501,Wireless Headphones,10,1200,12000
+2026-05-08,S-0502,Power Bank,20,600,12000
+2026-05-15,S-0503,Phone Case,50,200,10000
+2026-05-22,S-0504,Wireless Headphones,5,1200,6000
+2026-06-02,S-0601,Wireless Headphones,15,1200,18000
+2026-06-09,S-0602,Power Bank,25,600,15000
+2026-06-16,S-0603,Phone Case,60,200,12000
+2026-06-23,S-0604,Wireless Headphones,8,1200,9600
+2026-06-28,S-0605,Charging Cable,40,150,6000
